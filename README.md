@@ -23,3 +23,4 @@ Aplikasi ini mengonsumsi data secara real-time dari layanan MockAPI untuk menduk
 2.  **Navigation & Routing:** Manajemen navigasi antar halaman (Home, Add, Edit) menggunakan Vue Router dengan parameter ID yang dinamis.
 3.  **Modern UI/UX:** Penyempurnaan antarmuka menggunakan Tailwind CSS, mencakup tabel responsif, loading indicator, serta elemen interaktif seperti tombol hover dan shadow.
 4.  **Asynchronous Data Handling:** Implementasi Fetch API dengan penanganan async/await untuk memastikan data sinkron antara frontend dan backend tanpa page reload.
+# manager-app-crud-mockapi
