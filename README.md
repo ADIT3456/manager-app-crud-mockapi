@@ -1,24 +1,25 @@
-# Tugas Praktikum Pertemuan 16: Project - User Manager App + MockAPI
+# Tugas Praktikum Pertemuan 17: Project - User Manager App CRUD MockAPI
 
-Proyek ini merupakan implementasi tugas praktikum sistem *User Management* yang responsif menggunakan Vue 3 (Composition API) dan Tailwind CSS. Aplikasi ini mengintegrasikan komponen terstruktur (*modular components*) dengan manajemen navigasi halaman dinamis untuk mengelola data pengguna melalui integrasi *RESTful API* dari MockAPI.
+Proyek ini merupakan kelanjutan dari proyek pertemuan 16 yang diimplementasikan menggunakan Vue 3 (Composition API) dan Tailwind CSS. Pada tahap ini, aplikasi telah dikembangkan lebih lanjut dengan fitur CRUD (Create, Read, Update, Delete) yang terintegrasi penuh dengan RESTful API dari MockAPI untuk manajemen data pengguna secara dinamis.
 
 ## 👤 Identitas Mahasiswa
 
 *   **Nama:** Adit Riyawan
 *   **NIM:** D112411120
 *   **Kampus:** Politeknik TEDC Bandung
-*   **Mata Kuliah:** Praktikum 16
+*   **Mata Kuliah:** Praktikum 17
 
 ## 🌐 Sumber Data API
 
-Aplikasi ini mengonsumsi data secara *real-time* dari MockAPI untuk manajemen data pengguna (Create & Read). Endpoint yang digunakan adalah:
+Aplikasi ini mengonsumsi data secara real-time dari layanan MockAPI untuk mendukung manajemen data pengguna (Create, Read, Update, Delete).
 
-*   **Users Endpoint:** `https://<project>.mockapi.io/api/users` (Digunakan untuk menarik daftar pengguna dan menambahkan pengguna baru).
+## 🚀 Fitur Utama & Penyempurnaan
 
-## 🚀 Fitur Utama Layouting & API
-
-1.  **Modular Base Layout (`Layout.vue`):** Menggunakan mekanisme `<slot />` untuk menyisipkan konten halaman secara dinamis ke dalam kerangka aplikasi yang konsisten.
-2.  **Global Components:** Integrasi komponen navigasi yang konsisten di setiap halaman melalui *header* aplikasi.
-3.  **Dynamic Navigation:** Perpindahan konten halaman instan antara daftar pengguna dan form tambah pengguna tanpa memuat ulang (*re-render*) seluruh dokumen berkat manajemen *Vue Router*.
-4.  **Asynchronous API Integration:** Integrasi penuh menggunakan *Fetch API* untuk menarik daftar pengguna dan mengirim data baru langsung ke server MockAPI.
-5.  **Desain Modern & Responsif:** Memanfaatkan *utility-first classes* dari Tailwind CSS lengkap dengan efek visual estetika yang bersih, *padding* yang proporsional, serta transisi interaksi yang halus.
+1.  **Full CRUD Integration:**
+    *   **Create:** Menambahkan user baru melalui form yang tervalidasi.
+    *   **Read:** Menampilkan daftar user secara real-time dari API.
+    *   **Update:** Mengedit data pengguna yang sudah ada dengan pre-filled form.
+    *   **Delete:** Menghapus data pengguna dari server dengan konfirmasi.
+2.  **Navigation & Routing:** Manajemen navigasi antar halaman (Home, Add, Edit) menggunakan Vue Router dengan parameter ID yang dinamis.
+3.  **Modern UI/UX:** Penyempurnaan antarmuka menggunakan Tailwind CSS, mencakup tabel responsif, loading indicator, serta elemen interaktif seperti tombol hover dan shadow.
+4.  **Asynchronous Data Handling:** Implementasi Fetch API dengan penanganan async/await untuk memastikan data sinkron antara frontend dan backend tanpa page reload.
